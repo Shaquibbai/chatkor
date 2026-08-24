@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="application.ChatController"
+            prefWidth="1100"
+            prefHeight="700"
+            stylesheets="@application.css">
+
+    <!-- ================= TOP ================= -->
+
+    <top>
+
+        <HBox spacing="15"
+              alignment="CENTER_LEFT"
+              styleClass="top-bar">
+
+            <padding>
+                <Insets top="10" right="20" bottom="10" left="20"/>
+            </padding>
+
+            <Label text="💬 ChatKor"
+                   styleClass="title"/>
+
+            <Pane HBox.hgrow="ALWAYS"/>
+
+            <Label fx:id="usernameLabel"
+                   text="Username"
+                   styleClass="username"/>
+
+        </HBox>
+
+    </top>
+
+    <!-- ================= LEFT PANEL ================= -->
+
+    <left>
+
+        <VBox prefWidth="280"
+              styleClass="left-panel">
+
+            <padding>
+                <Insets top="15" right="15" bottom="15" left="15"/>
+            </padding>
+
+            <TextField fx:id="searchField"
+                       promptText="Search user..."
+                       styleClass="search-box"/>
+
+            <Label text="Users"
+                   styleClass="section-title"/>
+
+            <ListView fx:id="userList"
+                      VBox.vgrow="ALWAYS"/>
+
+        </VBox>
+
+    </left>
+
+    <!-- ================= CENTER ================= -->
+
+    <center>
+
+        <VBox spacing="10">
+
+            <padding>
+                <Insets top="15"
+                        right="15"
+                        bottom="15"
+                        left="15"/>
+            </padding>
+
+            <Label fx:id="chatLabel"
+                   text="Select a user"
+                   styleClass="chat-title"/>
+
+            <ScrollPane fx:id="scrollPane"
+                        fitToWidth="true"
+                        VBox.vgrow="ALWAYS"
+                        styleClass="chat-scroll">
+
+                <content>
+
+                    <VBox fx:id="chatBox"
+                          spacing="12"
+                          fillWidth="true">
+
+                        <padding>
+                            <Insets top="10"
+                                    right="10"
+                                    bottom="10"
+                                    left="10"/>
+                        </padding>
+
+                    </VBox>
+
+                </content>
+
+            </ScrollPane>
+
+        </VBox>
+
+    </center>
+
+    <!-- ================= BOTTOM ================= -->
+
+    <bottom>
+
+        <HBox spacing="10"
+              alignment="CENTER_LEFT"
+              styleClass="bottom-bar">
+
+            <padding>
+                <Insets top="10"
+                        right="15"
+                        bottom="10"
+                        left="15"/>
+            </padding>
+
+            <Button fx:id="imageButton"
+                    text="📎"
+                    onAction="#handleImage"
+                    prefWidth="45"/>
+
+            <TextField fx:id="inputField"
+                       promptText="Type a message..."
+                       HBox.hgrow="ALWAYS"/>
+
+            <Button fx:id="sendButton"
+                    text="Send"
+                    onAction="#handleSend"
+                    prefWidth="100"/>
+
+        </HBox>
+
+    </bottom>
+
+</BorderPane>

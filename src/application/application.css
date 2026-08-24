@@ -1,0 +1,176 @@
+/* ================= ROOT ================= */
+
+.root{
+    -fx-font-family: "Segoe UI";
+    -fx-background-color: #ECE5DD;
+}
+
+/* ================= TOP ================= */
+
+.top-bar{
+
+    -fx-background-color: #075E54;
+
+}
+
+.title{
+
+    -fx-font-size:24px;
+
+    -fx-font-weight:bold;
+
+    -fx-text-fill:white;
+
+}
+
+.username{
+
+    -fx-font-size:16px;
+
+    -fx-text-fill:white;
+
+}
+
+/* ================= LEFT ================= */
+
+.left-panel{
+
+    -fx-background-color:white;
+
+    -fx-border-color:#D6D6D6;
+
+    -fx-border-width:0 1 0 0;
+
+}
+
+.section-title{
+
+    -fx-font-size:18px;
+
+    -fx-font-weight:bold;
+
+}
+
+.search-box{
+
+    -fx-background-radius:20;
+
+    -fx-padding:8;
+
+}
+
+/* ================= LISTVIEW ================= */
+
+.list-view{
+
+    -fx-background-color:white;
+
+    -fx-background-radius:10;
+
+}
+
+.list-cell{
+
+    -fx-font-size:15px;
+
+    -fx-padding:12;
+
+}
+
+.list-cell:hover{
+
+    -fx-background-color:#E8F5E9;
+
+}
+
+.list-cell:selected{
+
+    -fx-background-color:#25D366;
+
+    -fx-text-fill:white;
+
+}
+
+/* ================= CHAT ================= */
+
+.chat-title{
+
+    -fx-font-size:18px;
+
+    -fx-font-weight:bold;
+
+}
+
+.chat-scroll{
+
+    -fx-background:white;
+
+    -fx-border-color:#DDDDDD;
+
+}
+
+.chat-scroll .viewport{
+
+    -fx-background-color:white;
+
+}
+
+/* ================= INPUT ================= */
+
+.bottom-bar{
+
+    -fx-background-color:white;
+
+    -fx-border-color:#CCCCCC;
+
+}
+
+.text-field{
+
+    -fx-font-size:15px;
+
+    -fx-background-radius:20;
+
+    -fx-padding:10;
+
+}
+
+/* ================= BUTTONS ================= */
+
+.button{
+
+    -fx-background-radius:25;
+
+    -fx-font-size:14px;
+
+    -fx-cursor:hand;
+
+}
+
+#sendButton{
+
+    -fx-background-color:#128C7E;
+
+    -fx-text-fill:white;
+
+}
+
+#sendButton:hover{
+
+    -fx-background-color:#0E7468;
+
+}
+
+#imageButton{
+
+    -fx-background-color:white;
+
+    -fx-font-size:18px;
+
+}
+
+#imageButton:hover{
+
+    -fx-background-color:#EEEEEE;
+
+}/* JavaFX CSS - Leave this comment until you have at least create one rule which uses -fx-Property */
